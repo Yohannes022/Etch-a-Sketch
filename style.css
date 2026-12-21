@@ -1,0 +1,40 @@
+* {
+	box-sizing: border-box;
+}
+
+body {
+	font-family: Arial, sans-serif;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 20px;
+}
+
+#resize-btn {
+	padding: 10px 20px;
+	cursor: pointer;
+}
+
+#container {
+	width: min(960px, 90vh);
+	aspect-ratio: 1 / 1;
+	display: flex;
+	flex-wrap: wrap;
+	border: 1px solid black;
+}
+
+.square {
+	flex: 0 0 calc(100% / var(--grid-size));
+	aspect-ratio: 1 / 1;
+	border: 1px solid #ddd;
+	position: relative;
+	overflow: hidden;
+}
+
+.shade {
+	position: absolute;
+	inset: 0;
+	background-color: black;
+	opacity: 0;
+	pointer-events: none;
+}
